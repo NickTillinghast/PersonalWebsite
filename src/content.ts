@@ -3,7 +3,7 @@
 import type { ImageMetadata } from 'astro'
 import amethystShot from './assets/amethystandash.png'
 import horrorsShot from './assets/nickshouseofhorrors.png'
-import juniorsShot from './assets/juniors.png'
+import juniorsShot from './assets/juniorsRedo.png'
 
 export const person = {
   firstName: 'Nick',

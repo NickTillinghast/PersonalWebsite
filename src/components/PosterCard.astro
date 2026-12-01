@@ -99,13 +99,13 @@ const external = (href: string) => /^https?:/.test(href)
     font-size: 13px;
     color: var(--muted);
   }
-  /* Same frame for every screenshot, showing its top (header + hero) */
+  /* Same frame for every screenshot, anchored top-left so wide shots keep the logo and headline */
   .poster-img {
     width: 100%;
     height: auto;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    object-position: top;
+    object-position: left top;
     border: 1px solid var(--border);
   }
   .body {

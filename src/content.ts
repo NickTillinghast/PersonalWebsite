@@ -41,7 +41,7 @@ export const hero = {
     { label: 'Role', value: person.role },
     { label: 'Stack', value: 'TypeScript · React · Next.js · AWS' },
     { label: 'Filmed in', value: person.location },
-    { label: 'Rated', value: 'R for relentless refactoring' },
+    { label: 'Rated', value: 'R for relentless learning' },
   ],
 }
 

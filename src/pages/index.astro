@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro'
 import PosterCard from '../components/PosterCard.astro'
-import { about, contact, hero, offTheClock, person, projects } from '../content'
+import { about, contact, hero, offTheClock, person, projects, resumeHref } from '../content'
 ---
 
 <Base>
@@ -17,6 +17,9 @@ import { about, contact, hero, offTheClock, person, projects } from '../content'
         <div class="actions">
           <a class="btn btn-primary" href="#work">See the work</a>
           <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn" href={resumeHref} target="_blank" rel="noopener">
+            Resume<span class="visually-hidden"> (PDF, opens in a new tab)</span>
+          </a>
         </div>
       </div>
       <dl class="credits glow" aria-label="Credits">
@@ -139,6 +142,14 @@ import { about, contact, hero, offTheClock, person, projects } from '../content'
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .credits {
     display: grid;

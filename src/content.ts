@@ -21,11 +21,15 @@ export const site = {
     'Full-stack developer in Colorado. I build web apps end to end, from the database to the last pixel. Also: horror fan.',
 }
 
+// The PDF lives in public/. Replace that file to update the resume
+export const resumeHref = '/nick-tillinghast-resume.pdf'
+
 export const nav = [
   { label: 'Work', href: '/#work' },
   { label: 'About', href: '/#about' },
   { label: 'Off the clock', href: '/#off' },
   { label: 'Contact', href: '/#contact' },
+  { label: 'Resume', href: resumeHref },
 ]
 
 export const hero = {

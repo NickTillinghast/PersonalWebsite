@@ -50,3 +50,13 @@ test('hero buttons point at real sections', async ({ page }) => {
   await page.getByRole('link', { name: 'See the work' }).click()
   await expect(page.locator('#work')).toBeInViewport()
 })
+
+test('resume links serve the PDF', async ({ page, request }) => {
+  await page.goto('/')
+  const links = page.locator('a[href$=".pdf"]')
+  await expect(links).toHaveCount(2)
+  const href = await links.first().getAttribute('href')
+  const response = await request.get(href!)
+  expect(response.status()).toBe(200)
+  expect(response.headers()['content-type']).toContain('application/pdf')
+})

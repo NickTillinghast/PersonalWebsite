@@ -12,7 +12,14 @@ import { fullName, nav } from '../content'
       <ul>
         {nav.map((item) => (
           <li>
-            <a href={item.href}>{item.label}</a>
+            {item.href.endsWith('.pdf') ? (
+              <a href={item.href} target="_blank" rel="noopener">
+                {item.label}
+                <span class="visually-hidden"> (PDF, opens in a new tab)</span>
+              </a>
+            ) : (
+              <a href={item.href}>{item.label}</a>
+            )}
           </li>
         ))}
       </ul>
@@ -66,6 +73,14 @@ import { fullName, nav } from '../content'
   }
   nav a {
     text-decoration: none;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .menu-btn {
     display: none;

@@ -132,8 +132,6 @@ Resources:
               StringEquals:
                 AWS:SourceArn: !Sub arn:${AWS::Partition}:cloudfront::${AWS::AccountId}:distribution/${Distribution}
 
-  # ---- DNS: the domain and www point at CloudFront ----
-
   ApexA:
     Type: AWS::Route53::RecordSet
     Properties:

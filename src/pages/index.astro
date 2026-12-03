@@ -36,8 +36,8 @@ import { about, contact, hero, offTheClock, person, projects, resumeHref } from 
 
     <section id="work" class="section" aria-labelledby="work-title">
       <div class="section-head">
-        <h2 id="work-title" class="display h2">Feature presentations</h2>
-        <p class="mono-note">{projects.length} titles · runtime varies</p>
+        <h2 id="work-title" class="display section-title">Feature presentations</h2>
+        <p class="caption">{projects.length} titles · runtime varies</p>
       </div>
       <div class="grid-3">
         {projects.map((project, i) => <PosterCard project={project} number={i + 1} />)}
@@ -46,7 +46,7 @@ import { about, contact, hero, offTheClock, person, projects, resumeHref } from 
 
     <section id="about" class="section" aria-labelledby="about-title">
       <div class="grid-2">
-        <h2 id="about-title" class="display h2">The making-of</h2>
+        <h2 id="about-title" class="display section-title">The making-of</h2>
         <div class="prose">
           {about.map((p) => <p>{p}</p>)}
         </div>
@@ -54,7 +54,7 @@ import { about, contact, hero, offTheClock, person, projects, resumeHref } from 
     </section>
 
     <section id="off" class="section" aria-labelledby="off-title">
-      <h2 id="off-title" class="display h2 off-title">After the credits</h2>
+      <h2 id="off-title" class="display section-title off-title">After the credits</h2>
       <div class="grid-3">
         {
           offTheClock.map((item) => (

@@ -28,7 +28,7 @@ const external = (href: string) => /^https?:/.test(href)
           quality={80}
         />
       ) : (
-        <p class="poster-slot">{project.featured ? '[SCREENSHOT OR POSTER ART]' : '[SCREENSHOT]'}</p>
+        <p class="poster-placeholder">{project.featured ? '[SCREENSHOT OR POSTER ART]' : '[SCREENSHOT]'}</p>
       )
     }
   </div>
@@ -94,12 +94,11 @@ const external = (href: string) => /^https?:/.test(href)
   .featured .poster-title {
     color: var(--red);
   }
-  .poster-slot {
+  .poster-placeholder {
     margin: 0;
     font-size: 13px;
     color: var(--muted);
   }
-  /* Same frame for every screenshot, anchored top-left so wide shots keep the logo and headline */
   .poster-img {
     width: 100%;
     height: auto;
